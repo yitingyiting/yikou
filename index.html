@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>法拉盛和新泽西 · 团购菜单与餐厅口碑</title>
+<title>一口 YIKOU · 纽约与新泽西团购美食指南</title>
 <meta name="description" content="按类别浏览法拉盛和新泽西的 70 份餐厅菜单、菜品图片、价格和中文口碑摘要。">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#d6382b">
+<meta name="theme-color" content="#fffbf3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20aria-hidden%3D%22true%22%20width%3D%2248%22%20height%3D%2248%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M4%2021h40c-1%2011-8%2018-20%2018S5%2032%204%2021Z%22%20fill%3D%22%23e94026%22%2F%3E%3Cpath%20d%3D%22M16%2041h16M13%2017q2-7%2010-7t11%207M23%2013%2038%203m-9%2012%2015-8%22%20stroke%3D%22%23e94026%22%20stroke-width%3D%223.7%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2017h30%22%20stroke%3D%22%23e94026%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M20%2030q4%205%208%200%22%20stroke%3D%22white%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%2F%3E%3Cg%20fill%3D%22white%22%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%2227%22%20r%3D%221.8%22%2F%3E%3Ccircle%20cx%3D%2233%22%20cy%3D%2227%22%20r%3D%221.8%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}
 :root{--ink:#272321;--muted:#746e69;--warm:#b73226;--red:#d6382b;--line:#ebe6e1;--tint:#fff1ed;--paper:#f9f7f3;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fff}
@@ -787,16 +788,287 @@ header #shopTools{margin-left:24px}
 #profile .shopHeading .ratings{grid-row:1/3}
 #profile .shopHeading .intro{margin-top:12px}
 @media(max-width:760px){#profile .shopHeading .ratings{grid-row:1}#profile .shopHeading .intro{margin-top:6px}}
+/* 一口 YIKOU */
+:root{--ink:#28221e;--red:#e63e25;--warm:#cf321c;--tint:#fff0e8;--line:#eee8e2;--muted:#766f69;--paper:#faf7f1}
+.wrap{width:min(1280px,92%)}
+header{background:#fffffff5;border-color:#f1ece6}
+header .wrap{height:74px;gap:24px}
+header .brand,.readingShop header .brand{letter-spacing:0;display:flex;gap:6px;color:var(--red);flex:none}
+header .brand svg,.readingShop header .brand svg{display:block;width:45px;height:45px}
+.brand b{font-size:28px;font-weight:900;letter-spacing:-.085em;-webkit-text-stroke:1.5px;line-height:1.2}
+.brand i{font:1000 23px/1 Arial,sans-serif;letter-spacing:-1.15px;-webkit-text-stroke:1px;margin:3px 0 0 4px;transform:skew(-7deg)}
+.scope{display:flex;align-items:center;gap:6px;padding:0 0 0 22px;border-left:1px solid #e8e3df;color:#57504b;font-size:14px;font-weight:550;white-space:nowrap}
+.scope svg{color:var(--red)}
+header .search{gap:10px;padding:0 18px;border:1px solid #efebe6;background:#f9f8f6;width:min(415px,39vw);height:43px;transition:box-shadow .2s}
+header .search input{font-size:15px}
+header .search:focus-within{background:white;box-shadow:0 0 0 3px #ff6a441a;border-color:#f76749}
+#savedHub,.keep,#surprise{display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;font-size:15px;font-weight:600;white-space:nowrap;border-radius:50px}
+#savedHub{height:42px;padding:0 5px;position:relative}
+#savedHub svg{width:21px;height:21px}
+#savedHub sup{background:var(--tint);color:var(--warm);font-size:12px;min-width:20px;padding:1px 5px;border-radius:20px}
+#savedHub[aria-pressed=true],#savedHub:hover,.keep[aria-pressed=true]{color:var(--red)}
+.keep[aria-pressed=true] svg,#savedHub[aria-pressed=true] svg{fill:currentColor}
+#welcome{background:#fff1d9;position:relative;overflow:hidden;display:flex;align-items:center;height:clamp(215px,18.2vw,258px);border-radius:24px;margin-top:24px;isolation:isolate}
+.blurb{position:relative;padding-left:5%;z-index:1}
+.blurb h1{font-size:clamp(36px,3.35vw,49px);font-weight:850;line-height:1.32;letter-spacing:.01em;-webkit-text-stroke:.025em;color:#321e14}
+.blurb em{color:var(--red);font-style:normal;position:relative}
+.blurb em svg{position:absolute;width:105%;bottom:-.11em;left:-.025em;height:.22em}
+.blurb p{font-weight:500;color:#71513d;font-size:clamp(15px,1.24vw,18px);margin:11px 0 21px;letter-spacing:.03em}
+.blurb p span{color:#af8866;padding:0 5px}
+#surprise{padding:11px 20px;background:var(--red);color:#fff;line-height:1.35;transition:transform .18s,background .18s}
+#surprise:hover{background:#cf331e;transform:translateY(-2px)}
+#surprise svg{transition:transform .3s}
+#surprise:hover svg{transform:rotate(50deg)}
+.feast{position:absolute;right:0;top:0;height:100%;width:auto;max-width:61%;pointer-events:none}
+.atHome main{margin-top:30px}
+.atHome main>section{padding-top:0}
+.atHome aside{padding-top:0}
+main{padding-bottom:20px}
+aside{top:94px;max-height:calc(100dvh - 108px);padding:6px 14px 18px 0;scrollbar-width:none;border-right:1px solid var(--line)}
+aside::-webkit-scrollbar,#pills::-webkit-scrollbar{display:none}
+#pills{display:none}
+.caption{font-size:17px;letter-spacing:.02em;font-weight:680;color:var(--ink);line-height:33px;margin:0 0 14px 11px}
+nav .navitem{padding:11px 13px;gap:11px;font-size:15px;border-radius:12px}
+nav .navitem.active,nav .navitem[aria-expanded=true]{background:#fff0e9;color:var(--warm)}
+nav .navitem.active svg{color:var(--red)}
+nav .navitem small{opacity:.85;font-size:13px}
+nav .navitem[aria-controls]:after{content:"";display:block;width:6px;height:6px;transform:rotate(45deg);border-right:1.5px solid;border-bottom:1.5px solid;margin:0 1px 4px 0;opacity:.55}
+nav .navitem[aria-expanded=true]:after{transform:rotate(225deg);margin:3px 1px 0 0}
+nav .shopitem{line-height:1.4}
+.familyTitle{margin-bottom:17px}
+.familyTitle h2{font-size:23px;letter-spacing:0;font-weight:740;display:flex;align-items:center;gap:11px}
+.familyTitle h2:before{content:"";height:.9em;width:5px;border-radius:4px;background:var(--red)}
+.familyTitle small{font-size:14px;margin-top:3px}
+.solo{font-weight:550;font-size:14px}
+.family+.family{padding-top:25px;margin-top:28px}
+.cards{gap:24px 19px}
+.shopWrap{position:relative;min-width:0}
+.shopTile{width:100%;height:100%;gap:5px}
+.heroPic{border-radius:16px;aspect-ratio:1.55;background:#fbf4e9}
+.tileline{margin-top:6px;align-items:baseline}
+.tileline strong{font-weight:680;font-size:18px}
+.tilemeta{font-size:13.5px;color:#7c736d}
+.tilemeta span{display:none}
+.placeScore{font-weight:650;font-size:14px;line-height:1.25}
+.placeScore svg{color:var(--red);width:14px;height:14px}
+.keep{height:34px;width:34px;background:#fffffff5;color:#45392e;box-shadow:0 2px 8px #2a130d1a;transition:color .18s,transform .18s}
+.shopWrap>.keep{position:absolute;right:10px;top:10px}
+.keep svg{height:19px;width:19px;stroke-width:2}
+.titleLine .keep{order:1;border:1px solid #ede5dd;box-shadow:none}
+.toMenu{order:2;background:var(--red)}
+.titleLine{gap:12px}
+@media(hover:hover){.keep:hover{color:var(--red);transform:scale(1.07)}.shopTile:hover .heroPic img{transform:scale(1.06)}}
+.onlyHere,.nothingY p{font-size:14px;color:var(--muted);margin-bottom:22px}
+.nothingY{text-align:center;padding:66px 16px;border-radius:20px;background:#fff8ee}
+.nothingY svg{color:var(--red);width:38px;height:38px;margin:0 auto 10px}
+.nothingY p{margin:8px auto}
+.nothingY button{background:var(--red);color:white;border-radius:28px;padding:10px 22px;margin:20px auto 0}
+#noticeY{position:fixed;bottom:calc(28px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:92%;color:white;background:#30221bea;box-shadow:0 4px 22px #46210f20;z-index:10;padding:11px 21px;border-radius:24px;font-size:14px;pointer-events:none}
+.reviewBrief{background:#fffbf4;border:1px solid #f3e9dd}
+#digest>div+div{border-color:#efe6d9}
+.plus #featured .pick{border-color:#ebe5df}
+#profile .plus .pick .frame,.food .photo{border-radius:14px}
+#profile .plus .pick:hover{border-color:#e2a28f}
+#trail{font-size:14px}
+#menu h2,.plus #featured #reviewTitle{font-weight:700}
+.dishTab[aria-pressed=true]{background:var(--red)}
+.food .price{color:var(--warm)}
+header #shopTools{margin-left:12px}
+.readingShop header .search{max-width:320px;flex:1}
+@media(min-width:1001px){main{grid-template-columns:clamp(211px,17vw,228px) minmax(0,1fr);gap:clamp(22px,2.3vw,32px)}}
+@media(max-width:1199px){nav .navitem{font-size:14px;padding:10px 9px;gap:8px}.tileline strong{font-size:16px}.cards{gap:20px 14px}.shopWrap>.keep{top:8px;right:8px}header .wrap{gap:19px}.placeScore{font-size:13px}.keep{width:31px;height:31px}}
+@media(max-width:1000px){
+ header .wrap{height:64px;gap:14px}
+ .wrap{width:93%}
+ .scope{display:none}
+ aside,.atHome aside{top:64px;max-height:none;border-right:none;padding:6px 0;z-index:5}
+ #restaurants{display:none}
+ .readingShop #restaurants{display:flex}
+ body:not(.readingShop) #pills{display:flex;gap:8px;position:relative;white-space:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding-block:3px;scrollbar-width:none}
+ .pillY{display:flex;align-items:center;flex:none;gap:5px;font-size:14px;padding:7px 13px;border-radius:40px;background:#f8f6f3;font-weight:550}
+ .pillY svg{width:17px;height:17px}
+ .pillY[aria-pressed=true]{background:#ffece3;color:var(--warm);font-weight:650}
+ header .search{flex:1;max-width:385px}
+ #welcome{height:195px;margin-top:16px}
+ .atHome main{margin-top:10px}
+ .atHome main>section{padding-top:16px}
+ .blurb{padding-left:4%}.blurb h1{font-size:clamp(26px,4vw,36px)}.blurb p{font-size:14px;margin:9px 0 16px;letter-spacing:0}.blurb p span{padding:0 1px}
+ .feast{max-width:none;right:-5%;height:100%}
+ #surprise{padding:9px 15px;font-size:14px}
+ .familyTitle h2{font-size:20px}.familyTitle{margin-bottom:13px}.familyTitle small{font-size:13px}
+ .menuhead.full{margin-top:1px}
+}
+@media(max-width:850px){#welcome{height:174px}.feast{right:-8%}.brand i{font-size:19px}.brand b{font-size:25px}}
+@media(max-width:760px){
+ .wrap{width:92%}
+ header .wrap,.readingShop header .wrap{height:58px;gap:12px}
+ header .brand svg,.readingShop header .brand svg{width:34px;height:34px}
+ header .brand,.readingShop header .brand{gap:4px}
+ .brand b{font-size:22px}
+ .brand i{display:none}
+ header .search{height:36px;padding:0 12px;gap:6px;max-width:none}
+ header .search input{font-size:16px;padding:5px 0}
+ header .search input::placeholder{font-size:13px}
+ header .search svg{height:16px;width:16px}
+ .readingShop header .search{max-width:none}
+ #savedHub{padding:0;min-width:34px}
+ #savedHub span{display:none}#savedHub sup{position:absolute;right:-5px;top:0px;padding:0 3px;min-width:15px;font-size:10px;background:var(--red);color:white}
+ .readingShop aside,aside,.atHome aside{top:58px}
+ .readingShop #filters{top:104px}
+ .readingShop #menu,#profile .plus #featured,#reviews{scroll-margin-top:112px}
+ #welcome{border-radius:18px;height:158px;margin-top:9px}
+ .feast{right:-11%}
+ .blurb p{font-size:12px}
+ .familyTitle h2{font-size:19px;gap:8px}.familyTitle h2:before{width:4px}
+ .familyTitle small{font-size:12px}.familyTitle{gap:8px}
+ .solo{font-size:13px}
+ .family+.family{margin-top:20px;padding-top:18px}
+ .heroPic{border-radius:13px;aspect-ratio:1.44}
+ .tileline{margin-top:4px}.tilemeta{font-size:12px}
+ #profile .titleLine .keep{width:29px;height:29px}
+ #profile .titleLine .keep svg{width:15px;height:15px}
+ #trail{font-size:13px}
+ #profile .titleLine{gap:5px 8px}
+}
+@media(max-width:600px){
+ #welcome{height:146px}.feast{right:-13%;height:90%;top:auto;bottom:0}
+ .blurb h1{font-size:clamp(20px,4.9vw,26px)}
+ .blurb p{font-size:12px;max-width:175px;line-height:1.5}
+ .blurb p small{display:none}.blurb p span:first-child:after{content:" "}
+ #surprise{font-size:12px;gap:5px;padding:8px 12px}#surprise svg{width:16px;height:16px}
+ .cards{gap:18px 12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tileline{flex-wrap:nowrap}.tileline strong{font-size:15.5px}
+ .shopWrap>.keep{width:30px;height:30px;right:7px;top:7px}.keep svg{width:17px;height:17px}
+ .pillY{font-size:13px;padding:7px 12px}.placeScore svg{width:13px;height:13px}
+ .placeScore{font-size:12px}
+}
+@media(max-width:515px){
+ #welcome{height:clamp(125px,34.8vw,158px)}
+ .feast{width:71%;height:auto;right:-14.5%;bottom:0;top:auto;transform:scale(1.12);transform-origin:center bottom}
+ .blurb{padding-left:4.6%}.blurb h1{font-size:5.45vw}
+ .blurb p{font-size:clamp(11px,2.95vw,13px);margin:7px 0 13px}
+ #welcome .blurb p small{display:none}
+ .familyTitle h2{font-size:18px}.familyTitle small{font-size:11.5px}.familyTitle{gap:7px}
+ .atHome main{margin-top:8px}
+}
+@media(max-width:369px){header .wrap,.readingShop header .wrap{gap:7px}.familyTitle small{display:none}.blurb p{font-size:10px}.tileline strong{font-size:14px}.solo{font-size:12px}.brand b{font-size:20px}#surprise{padding:7px 10px}.blurb p{margin:6px 0 10px}}
+@media(min-width:601px) and (max-width:700px){.feast{right:-13%;height:91%;top:auto;bottom:0}}
+@media(min-width:761px) and (max-width:780px){.cards{grid-template-columns:repeat(4,minmax(0,1fr))}.tileline strong{font-size:15px}}
+@media(max-width:760px){
+ header .brand,.readingShop header .brand{display:grid;grid-template-columns:34px auto;grid-template-rows:22px 10px;gap:2px 5px}
+ header .brand svg{grid-row:1/3}
+ .brand b{letter-spacing:.02em;line-height:1;font-size:21px}
+ .brand i{display:block;font:900 10px/1 Arial,sans-serif;letter-spacing:1.15px;margin:0;-webkit-text-stroke:.4px;transform:none}
+}
+
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<button class="brand" aria-label="查看全部餐厅"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#dd392d"/><path d="M6 20H34Q31 32 20 32T6 20" fill="white"/><path d="M11 16Q17 9 28 15M20 13L32 5M24 14L35 9" stroke="white" stroke-width="2.6" stroke-linecap="round"/></svg>团购菜单</button>
-<span class="scope">10 类 · 70 份菜单 · 2,035 款</span>
+<button class="brand" aria-label="一口 YIKOU，查看全部餐厅"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M4 21h40c-1 11-8 18-20 18S5 32 4 21Z" fill="#e94026"/><path d="M16 41h16M13 17q2-7 10-7t11 7M23 13 38 3m-9 12 15-8" stroke="#e94026" stroke-width="3.7" stroke-linecap="round"/><path d="M7 17h30" stroke="#e94026" stroke-width="3" stroke-linecap="round"/><path d="M20 30q4 5 8 0" stroke="white" stroke-width="2.3" stroke-linecap="round"/><g fill="white"><circle cx="15" cy="27" r="1.8"/><circle cx="33" cy="27" r="1.8"/></g></svg><b>一口</b><i>YIKOU</i></button>
+<span class="scope"><svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>纽约 · 新泽西</span>
 <div id="shopTools" role="group" aria-label="本店导航" hidden><button id="toolsReviews">评价</button><button id="toolsDishes">口碑菜</button><button id="toolsMenu">菜单</button><button id="toolsStats" aria-haspopup="dialog" aria-label="菜品统计"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="3"><path d="M4 20v-6m7 6V4m7 16V9"/></svg>统计</button></div>
 <label class="search"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input aria-label="搜餐厅、菜名或类别" type="search" id="q" placeholder="搜餐厅、菜名或类别" autocomplete="off"></label>
+<button id="savedHub" aria-label="我的收藏" title="我的收藏"></button>
 </div></header>
-<main class="wrap"><aside><div class="caption">餐厅分类</div><nav aria-label="餐厅菜单"></nav><div id="restaurants"><label for="picker">切换餐厅</label><select aria-label="选择餐厅" id="picker"></select><button id="all" type="button">全部菜品</button></div></aside>
+<div class="wrap" id="welcome" hidden>
+<div class="blurb"><h1>今天吃点<em>什么<svg viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path fill="#f8ac35" d="M2 8Q61 -5 118 6L117 10Q65 5 6 12Z"/></svg></em>？</h1>
+<p><small style="font:inherit">10 大分类 <span>·</span></small> 70 份菜单 <span>·</span> 2,035 道菜</p>
+<button id="surprise"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><g transform="rotate(-13 12 12)"><rect x="3" y="3" width="18" height="18" rx="4"/><path stroke-width="3.1" d="M8 8h.01M16 16h.01M12 12h.01"/></g></svg>帮我选一家</button></div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" fill="none" stroke="#442619" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="feast">
+<defs>
+<pattern id="dotsY" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><circle cx="1" cy="1" r=".8" stroke="none" fill="#8d321a" opacity=".45"/></pattern>
+<pattern id="winY" width="7" height="9" patternUnits="userSpaceOnUse"><path d="M3 1v3" stroke="#efaf7c" stroke-width="2.4"/></pattern>
+<pattern id="checkY" width="40" height="40" patternTransform="rotate(18) skewX(-28) scale(1 .64)" patternUnits="userSpaceOnUse"><rect width="40" height="40" fill="#fff7e5" stroke="none"/><path d="M0 10h40M10 0v40" stroke="#ff7b62" opacity=".48" stroke-width="20" stroke-linecap="butt"/></pattern>
+<g id="baoY">
+<path d="M-44 8Q-46-9-15-25Q-24-40-4-33Q3-42 9-33Q26-39 17-25Q46-10 44 9C39 41-42 40-44 8Z" fill="#fffcdf"/>
+<path d="M-42 6Q-14 38 30 8Q34-2 16-23Q46-1 41 12Q36 28 4 30Q-35 31-42 6" stroke="none" fill="#ffd18a"/>
+<path d="M-15-25q16 7 32 0M-10-24Q-31-14-33 1m26-24Q-24-10-21 7m18-29Q-9-12-9-4m13-18Q14-9 11 6m0-30Q30-7 25 0M-9-30l5 4m10-4-2 4" stroke-width="1.95"/>
+<path d="M-23 18q20 10 49-3" stroke="#df974c" stroke-dasharray="2 5" stroke-width="3"/>
+</g>
+<g id="leafY"><path d="M-2 6Q-17 4-15-6Q-29-21-16-28Q-14-44-3-39Q6-51 14-36Q29-37 24-24Q34-13 16-5Q10 4-2 6Z" fill="#78a453"/><path d="M1 12 6-33M4-15l12-8M3-5l11-6M3-12l-11-12M4-21l-5-10" stroke-width="2"/></g>
+<g id="meatY"><path d="M-35 2-23-15l34-7L31-9l4 17-17 13-41 2Z" fill="#ac4524"/><path d="M-33 2-3 10 30-8 11-21-22-15Z" fill="#e97336"/><path d="M-26 7Q-5 26 28 4M-14-13l-9 9m19-10-8 11m22-13L-4 3m24-15L9-3" stroke="#ffb961" stroke-width="3"/><path d="M-13 3-6 6m13 9 13-5" stroke-width="2"/></g>
+<path id="glintY" d="M0-14Q1-1 10 0Q1 2 0 14Q-1 2-10 0Q-2-1 0-14Z" stroke="#c24b21" fill="#ffb423" stroke-width="1.8"/>
+</defs>
+<!-- Manhattan and East River -->
+<circle cx="199" cy="129" r="78" fill="#ffdb90" stroke="none"/>
+<g stroke="#e9966a" stroke-width="1.55" fill="#ffedcd">
+<path d="M0 194h23v-25h16v12h8v-44h17v-17h12v17h9v-33h21v38h8V84h8V72h9v12h6v49h12V96h6V78h5V59h6V47h6V30h5v17h6v12h6v19h5v18h6v47h16v-28h20v13h23v55h85v31H0" stroke-linejoin="miter"/>
+<path d="M175 30V9m-15 51h29m-24 9v78m6-78v61m7-62v65m7-63v86m-30-53v28m-27-60V55m-32 46V89"/>
+<path d="M51 145h10v38H51zm40-33h11v67H91zm28-21h13v68h-13zm100 34h12v37h-12z" fill="url(#winY)" stroke="none"/>
+<path d="M496 190v-58h15v12h28v-36h24v33h21v-27h17v18h11V90h27v56h25v-24h26v94H496"/>
+<path d="M690 99q-58 54-109-11-30 26-92 35M690 108q-58 53-109-11-30 26-92 35M690 179l-191-19v9l191 20Z"/>
+<path d="M602 124v46m11-39v41m12-37v38m12-37v39m12-42v43m12-47v47m12-53v55m11-62v63"/>
+<path fill="#ffdfac" d="M556 203V89h5v-9h8v9h17v-9h8v9h5v115h-10v-86l-5-9-4 8v86h-6v-86l-5-9-4 8v85Z"/>
+<path d="M0 210h124m473 6h88M18 202h21m602 22h31M25 104h53q-5-7-16-7c-3-20-21-19-23-2q-9-2-14 9ZM509 63h42q-3-7-12-6-8-20-19 0-8-1-11 6Z" fill="#fff9e8"/>
+</g>
+<path d="M182 215 437 177 690 222v48H351Z" fill="url(#checkY)" stroke="none"/>
+<ellipse cx="335" cy="237" rx="210" ry="18" stroke="none" fill="#ad4822" opacity=".15"/>
+<g class="wisps" stroke="#d56938" stroke-width="3.3">
+<path d="M241 97c14-23-29-25-6-58M261 86c20-21-17-28 2-45M473 102c16-12-14-18 6-34"/>
+</g>
+<!-- porcelain bowl -->
+<path d="M305 217v23c14 15 101 18 121-1v-24" fill="#d44327"/>
+<path d="M209 139C225 272 498 280 518 139Z" fill="#fff8de" stroke-width="3.6"/>
+<path d="M236 176Q341 276 501 163Q469 240 365 238Q274 234 236 176" fill="#ffda98" stroke="none"/>
+<path d="M265 201Q407 261 496 165Q459 242 362 238Q302 237 265 201" fill="url(#dotsY)" stroke="none"/>
+<path d="M215 153C254 198 465 202 512 153L499 179C448 227 274 220 230 181Z" stroke="#b3381b" fill="#e43c20"/>
+<path d="M230 175Q258 200 335 204m55 0q75-4 108-29" stroke="#ffb451" stroke-width="2"/>
+<ellipse cx="363" cy="137" rx="156" ry="46" fill="#fffbe9" stroke-width="3.6"/>
+<ellipse cx="363" cy="137" rx="145" ry="38" fill="#f5a537"/>
+<ellipse cx="363" cy="144" rx="140" ry="31" fill="#cd4221" stroke="none"/>
+<g stroke-width="2.7"><use href="#leafY" transform="translate(442,128) rotate(38) scale(1.1)"/><use href="#leafY" transform="translate(460,144) rotate(66)"/><use href="#leafY" transform="translate(427,137) rotate(-18)"/></g>
+<!-- lifted noodles -->
+<g fill="none">
+<path d="M304 143c86 19-7-115 61-108s-22 105 38 104" stroke-width="27" stroke="#6d3717"/>
+<path d="M304 143c86 19-7-115 61-108s-22 105 38 104" stroke-width="22" stroke="#ffcc48"/>
+<path d="M304 143c86 19-7-115 61-108s-22 105 38 104" stroke-width="13" stroke="#803810"/>
+<path d="M304 143c86 19-7-115 61-108s-22 105 38 104" stroke-width="9" stroke="#ffda62"/>
+<path d="M304 143c86 19-7-115 61-108s-22 105 38 104" stroke-width="2" stroke="#7d4518"/>
+<path d="M359 44C346 70 391 102 355 145M377 41c-7 41 37 47 13 72" stroke="#502813" stroke-width="11"/>
+<path d="M359 44C346 70 391 102 355 145M377 41c-7 41 37 47 13 72" stroke="#ffcf47" stroke-width="6.5"/>
+<path d="M310 143q21-21 54 0t72-2m-145 18q17-22 50-4t69-7m-83 17q6-16 36-3t48-12" stroke="#6f3515" stroke-width="12"/>
+<path d="M310 143q21-21 54 0t72-2m-145 18q17-22 50-4t69-7m-83 17q6-16 36-3t48-12" stroke="#ffce4e" stroke-width="7"/>
+</g>
+<path d="M303 32 555 -15l3 10-253 41ZM300 51 570 6l2 10-271 40Z" fill="#ac321a"/>
+<path d="M417 14 538-8m-108 42L554 13" stroke="#ff9462" stroke-width="2.3"/>
+<path d="M339 47q-3-24 12-25 9 0 8 20m-5 1q-2-26 14-23 13 1 11 19m-7 2q3-18 13-13 7 3 6 10" stroke="#4b2716" stroke-width="11"/>
+<path d="M339 47q-3-24 12-25 9 0 8 20m-5 1q-2-26 14-23 13 1 11 19m-7 2q3-18 13-13 7 3 6 10" stroke="#ffd35a" stroke-width="6"/>
+<use href="#meatY" transform="translate(298,108) rotate(-16) scale(.87)"/>
+<use href="#meatY" transform="translate(265,135) rotate(15) scale(.76)"/>
+<use href="#meatY" transform="translate(310,137) rotate(-8) scale(.72)"/>
+<g transform="rotate(-19 440 140)"><ellipse cx="441" cy="137" rx="35" ry="24" fill="#fffbdf"/><ellipse cx="446" cy="137" rx="17" ry="14" fill="#ff961e"/><path d="M435 135q3-7 11-7" stroke="#fff4b4" stroke-width="4"/></g>
+<g fill="#95bc49" stroke-width="1.7">
+<path d="m285 159 6-7 8 5-8 7zm43-39 9 4-4 8-8-3zm85 41 4-10 10 2-6 9zm-60-27 3-8 11 2-3 8zm47-18 9 3-4 9-10-3z"/>
+<ellipse cx="384" cy="151" rx="6" ry="4"/><ellipse cx="311" cy="103" rx="6" ry="4"/><ellipse cx="261" cy="118" rx="6" ry="4"/>
+</g>
+<path d="M318 216q48 14 96 0" stroke="#a6351c" stroke-width="3"/>
+<g transform="translate(159 188) rotate(-5)">
+<ellipse cx="0" cy="26" rx="104" ry="25" fill="#e3963f"/>
+<path d="M-103-3v32q11 30 103 27t103-28V-3" fill="#ffbd58" stroke-width="3.3"/>
+<path d="M-101 15Q-79 37 1 36T102 12M-101 27Q-75 51 3 48T101 22" stroke="#c5702a"/>
+<path d="M-80 21v15m20-10v20m9-15v13m79-10v16m6-17v16m33-23v14" stroke-width="1.9"/>
+<ellipse cy="-4" rx="104" ry="30" fill="#ffdb84" stroke-width="3.3"/>
+<ellipse cy="-4" rx="94" ry="23" fill="#ac5426"/>
+<use href="#baoY" transform="translate(-4,-35) rotate(-6) scale(.91)"/>
+<use href="#baoY" transform="translate(44,-12) rotate(7) scale(.96 .87)"/>
+<use href="#baoY" transform="translate(-36,-12) rotate(-7) scale(1 .92)"/>
+<path d="M-103-5C-98 38 99 34 104-6L104 6C98 44-97 49-103 5Z" fill="#ffce70"/>
+</g>
+<!-- chili oil -->
+<g transform="translate(530 219) rotate(6)">
+<path d="M-54-15q4 52 54 50t54-50" fill="#faead1" stroke-width="3"/>
+<path d="M-48 4q48 30 96-1M-45 10q45 30 90-1" stroke="#477464" stroke-width="3"/>
+<ellipse cy="-14" rx="55" ry="19" fill="#fff8ec" stroke-width="3"/>
+<ellipse cy="-11" rx="46" ry="13" fill="#b32812"/>
+<path d="m-23-11 4-2m8 9 3-3m7-8 5 1m9-4 3 2m6 8 4-1m-58 2h3m61-8 4 1M7-8l3 2" stroke="#ffca58" stroke-width="3"/>
+</g>
+<use href="#glintY" x="87" y="68"/><use href="#glintY" x="517" y="91"/><use href="#glintY" x="284" y="227"/><use href="#glintY" x="619" y="161"/>
+<path d="m203 29-11-12m22 9-1-15M73 240l-19 11m34-9-8 13m430-133 13-8m-9 18 16-1" stroke="#ed542e" stroke-width="4"/>
+</svg>
+</div>
+<div id="noticeY" role="status" hidden></div>
+<main class="wrap"><aside><div id="pills"></div><div class="caption">餐厅分类</div><nav aria-label="餐厅菜单"></nav><div id="restaurants"><label for="picker">切换餐厅</label><select aria-label="选择餐厅" id="picker"></select><button id="all" type="button">全部菜品</button></div></aside>
 <section>
 <div id="directory"></div><div id="trail" hidden></div><div id="profile"></div><div id="hits" hidden aria-label="匹配餐厅"></div>
 <div class="menuhead" id="menu" tabindex="-1"><h2 aria-live="polite"></h2><button type="button" id="toProfile">回到餐厅简介 ↑</button></div>
@@ -944,7 +1216,7 @@ function choose(s){go(s?s.id:'all')}
 function load(id,y=0,selected=-1){
  q.value='';current=shops.find(s=>s.id===id)||null;
  group=current?lookup.get(current).g:groups.findIndex((_,i)=>id==='type-'+i);
- page=current?'shop':id==='all'?'all':'directory';
+ page=current?'shop':id==='all'?'all':id==='saved'?'saved':'directory';
  sectionIndex=current&&selected<sections[lookup.get(current).i].length?selected:-1;
  render();window.scrollTo(0,y)
 }
@@ -960,7 +1232,7 @@ function navItem(id,name,count,symbol,activate=()=>go(id)){
 }
 navItem('directory','全部餐厅',shops.length,glyph('M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z'));
 navItem('all','全部菜品','2,035',glyph('M3 5h2M9 5h12M3 12h2m4 0h12M3 19h2m4 0h12'));
-picker.add(new Option('全部餐厅 · 按类别浏览','directory'));picker.add(new Option('全部菜品 · 2,035 款','all'));
+picker.add(new Option('我的收藏','saved'));picker.add(new Option('全部餐厅 · 按类别浏览','directory'));picker.add(new Option('全部菜品 · 2,035 款','all'));
 for(const [i,[name,ids]] of groups.entries()){
  const id='type-'+i,root=navItem(id,name,ids.length,glyph(i),()=>{
   if(group===i)setGroupExpanded(i,sub.hidden);
@@ -976,7 +1248,7 @@ for(const [i,[name,ids]] of groups.entries()){
 }
 picker.onchange=()=>go(picker.value);
 function navState(){
- const id=current?.id||(group>=0?'type-'+group:page==='directory'?'directory':'all');
+ const id=page==='saved'?'saved':current?.id||(group>=0?'type-'+group:page==='directory'?'directory':'all');
  picker.value=id;
  for(const [i] of groups.entries())setGroupExpanded(i,i===group);
  for(const b of nav.querySelectorAll('button')){
@@ -1000,10 +1272,69 @@ function trailFor(){
  if(current)trail.append(button(esc(groups[group][0]),'',()=>go('type-'+group)),' › ',current.shop);
  else trail.append(groups[group][0]);
 }
+const libraryKey='yikou-places-v1',savedY=new Set();
+try{const ids=JSON.parse(localStorage.getItem(libraryKey)||'[]');for(const id of ids)if(shops.some(s=>s.id===id))savedY.add(id)}catch{}
+const hubY=$('#savedHub'),bannerY=$('#welcome'),pillsY=$('#pills');
+let noticeTimerY;
+function hintY(msg){
+ const el=$('#noticeY');el.textContent=msg;el.hidden=false;clearTimeout(noticeTimerY);noticeTimerY=setTimeout(()=>el.hidden=true,2100)
+}
+function syncHub(){
+ hubY.innerHTML=icon('heart')+'<span>我的收藏</span>'+(savedY.size?'<sup>'+savedY.size+'</sup>':'');
+ hubY.setAttribute('aria-pressed',String(page==='saved'))
+}
+function saveButton(s){
+ const b=button(icon('heart'),'keep',()=>{
+  const remove=savedY.has(s.id);
+  if(remove)savedY.delete(s.id);else savedY.add(s.id);
+  let persisted=true;try{localStorage.setItem(libraryKey,JSON.stringify([...savedY]))}catch{persisted=false}
+  mark();syncHub();
+  hintY((remove?'已取消收藏':'已收藏')+' · '+s.shop+(persisted?'':'（仅本次浏览有效）'));
+  if(page==='saved')drawSaved()
+ });
+ function mark(){b.setAttribute('aria-pressed',String(savedY.has(s.id)));b.title=(savedY.has(s.id)?'取消收藏':'收藏')+s.shop;b.setAttribute('aria-label',b.title)}
+ mark();return b
+}
+function drawSaved(){
+ home.replaceChildren();
+ const t=document.createElement('div');t.className='familyTitle';t.innerHTML='<h2>我的收藏</h2><small>'+savedY.size+' 份菜单</small>';
+ t.append(button('全部餐厅 →','solo',()=>go('directory')));home.append(t);
+ const n=document.createElement('p');n.className='onlyHere';n.textContent='收藏仅保存在当前浏览器中。';home.append(n);
+ if(!savedY.size){
+  const empty=document.createElement('div');empty.className='nothingY';
+  empty.innerHTML=icon('heart')+'<h2>还没有收藏的餐厅</h2><p>点一下餐厅照片上的爱心，下次就能在这里找到它。</p>';
+  empty.append(button('逛逛餐厅','more',()=>go('directory')));home.append(empty);return
+ }
+ const list=document.createElement('div');list.className='cards';
+ for(const id of [...savedY].reverse())list.append(shopTile(shops.findIndex(s=>s.id===id)));
+ home.append(list)
+}
+hubY.onclick=()=>go(page==='saved'?'directory':'saved');
+$('#surprise').onclick=()=>choose(shops[Math.floor(Math.random()*shops.length)]);
+const pData=[['全部餐厅','directory'],['全部菜品','all'],...groups.map(([n],i)=>[n,'type-'+i])];
+for(const [j,[name,id]] of pData.entries()){
+ const pill=button((j>1?glyph(j-2):'')+esc(name),'pillY',()=>go(j>1&&group===j-2?'directory':id));
+ pillsY.append(pill)
+}
+function syncY(){
+ const startY=page==='directory'&&group===-1;
+ bannerY.hidden=!startY;
+ document.body.classList.toggle('atHome',startY);
+ document.body.classList.toggle('atSaved',page==='saved');
+ document.title=(current?.shop||groups[group]?.[0]||(page==='saved'?'我的收藏':page==='all'?'全部菜品':''))?((current?.shop||groups[group]?.[0]||(page==='saved'?'我的收藏':'全部菜品'))+' · 一口 YIKOU'):'一口 YIKOU · 纽约与新泽西团购美食指南';
+ syncHub();
+ const focus=page==='saved'?-1:group>=0?group+2:page==='directory'?0:1;
+ for(const [i,b] of [...pillsY.children].entries()){
+  b.setAttribute('aria-pressed',String(i===focus));
+  if(i===focus&&compact.matches&&!current)pillsY.scrollLeft=i===0?0:Math.max(0,b.offsetLeft-(pillsY.clientWidth-b.offsetWidth)/2)
+ }
+}
+
 function shopTile(i){
  const s=shops[i],rating=s.rating&&!s.historical?'<span class="placeScore">'+icon('star')+s.rating+'</span>':'';
- const b=button('<span class="heroPic"><img loading="lazy" alt="" data-food="'+src(covers[i])+'"></span><span class="tileline"><strong>'+esc(s.shop)+'</strong>'+rating+'</span><span class="tilemeta">'+esc(s.kind)+' · '+s.size+' 款<span>看菜单 ›</span></span>','shopTile',()=>choose(s));
- b.setAttribute('aria-label',s.shop+'，'+s.size+' 款，查看简介与菜单');return b
+ const b=button('<span class="heroPic"><img loading="lazy" alt="" data-food="'+src(covers[i])+'"></span><span class="tileline"><strong>'+esc(s.shop)+'</strong>'+rating+'</span><span class="tilemeta">'+esc(s.kind)+' · '+s.size+' 款<span>看菜单 →</span></span>','shopTile',()=>choose(s));
+ b.setAttribute('aria-label',s.shop+'，'+s.size+' 款，查看简介与菜单');
+ const box=document.createElement('div');box.className='shopWrap';box.append(b,saveButton(s));return box
 }
 function directory(){
  home.replaceChildren();
@@ -1012,7 +1343,7 @@ function directory(){
   const area=document.createElement('div');area.className='family';
   const count=ids.reduce((x,j)=>x+shops[j].size,0);
   const h=document.createElement('div');h.className='familyTitle';h.innerHTML='<h2>'+esc(name)+'</h2><small>'+ids.length+' 份菜单 · '+count+' 款</small>';
-  if(group<0)h.append(button('只看这类 <span>›</span>','solo',()=>go('type-'+i)));
+  if(group<0)h.append(button('只看这类 <span>→</span>','solo',()=>go('type-'+i)));
   else h.append(button('查看全部餐厅','solo',()=>go('directory')));
   area.append(h);const cards=document.createElement('div');cards.className='cards';ids.forEach(j=>cards.append(shopTile(j)));area.append(cards);home.append(area);
  }
@@ -1304,6 +1635,7 @@ function profile(s){
   '<div id="picks"></div><details id="extras"><summary><span id="exlabel"></span><span class="sub">本期未确认同款</span></summary><div id="other"></div></details>'+
   '<div id="scopeText"></div><div class="sources" id="sources"></div></section></div>';
  panel.innerHTML=head+brief+featured;
+ $('.titleLine').append(saveButton(s));
  const key=$('#expandReviews'),detail=$('#byPlatform');
  function showReviews(expanded){
   key.setAttribute('aria-expanded',String(expanded));
@@ -1368,7 +1700,8 @@ function menuSections(){
 quick.onchange=()=>selectDishCategory(Number(quick.value));
 function render(){
  const terms=q.value.trim().split(/\s+/).map(normal).filter(Boolean);
- const isHome=page==='directory';
+ const isHome=page==='directory'||page==='saved';
+ syncY();
  shopTools.hidden=!current;
  $('#all').hidden=!!current;
  document.body.classList.toggle('readingShop',!!current);
@@ -1378,7 +1711,7 @@ function render(){
  $('#menu').hidden=isHome;$('#menu').classList.toggle('full',!current);$('#toProfile').hidden=!current;
  filters.hidden=true;blocks.replaceChildren();grid.replaceChildren();grid.hidden=isHome||!!current;
  more.hidden=true;$('#empty').hidden=true;cursor=0;groupOfLast='';
- if(isHome){directory();return}
+ if(isHome){if(page==='saved')drawSaved();else directory();return}
  if(current){
   profile(current);$('#menu h2').innerHTML='本店菜单<small>'+current.size+' 款</small>';
   menuSections();return
